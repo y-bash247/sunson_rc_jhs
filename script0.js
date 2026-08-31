@@ -60,3 +60,22 @@ newsData.forEach(item => {
     newsContainer.appendChild(card);
 });
 
+
+// Select the dropdown button and the menu container
+const dropdownBtn = document.querySelector('.dropdown-btn');
+const dropdownMenu = document.querySelector('.dropdown-menu');
+
+// Toggle the menu visibility when the button is clicked
+dropdownBtn.addEventListener('click', (event) => {
+  // Prevents the click from instantly bubbling up to the document
+  event.stopPropagation(); 
+  dropdownMenu.classList.toggle('show');
+});
+
+// Close the menu if the user clicks anywhere outside of it
+document.addEventListener('click', () => {
+  if (dropdownMenu.classList.contains('show')) {
+    dropdownMenu.classList.remove('show');
+  }
+});
+
