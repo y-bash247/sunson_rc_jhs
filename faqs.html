@@ -3,84 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sunson jhs | faqs</title>
-    <link rel="stylesheet" href="style0.css">
+    <title>FAQ Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .faq-item {
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+        }
+        .faq-question {
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 12px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #333;
+        }
+        .faq-question:hover {
+            color: #007BFF;
+        }
+        .faq-question::after {
+            content: '+';
+            font-size: 20px;
+            transition: transform 0.3s;
+        }
+        .faq-item.active .faq-question::after {
+            content: '-';
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 12px;
+            color: #555;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 150px; /* Adjust if your answers are longer */
+            padding-bottom: 12px;
+        }
+    </style>
 </head>
-<body class="body-6">
-    <header style="font-size: 30px; font-weight: bold; background-color: rgb(78, 173, 22); text-align: center">
-        <div class="logo-a">
-            <h2>FREQUENTLY ASKED QUESTIONS (FAQS)</h2>
-        </div>
-    </header>
-    <section class="hero-1a">
-        <form class="form-container3">
-            <div>
-                <h2>Some of the questions people frequntly ask about the school are:</h2>
-            </div>
-            <br>
-            <div>
-                <h3>Admissions and Enrollment: </h3>
-                <p>
-                   => <strong> What are the age requirements for new students?</strong> <br>There is no age limit for new students once the student completes basic 6.
-                </p>
-                <br>
-                <p>
-                  => <strong>How do I apply for admission?</strong> <br> Pick an admission form from the school. Complete the form and submit to the headteacher together with a birth cert or your date of birth.
-                </p>
-                <br>
-                <p>
-                  =><strong> Do you charge fees for new students?</strong> <br> No. We do not charge fees for admissions. The admission form is also free. 
-                </p>
-                <br>
-            </div> ___________________________________________________________________________________
-            <br>
-            <div>
-                <h3> Daily Operations and Schedules: </h3>
-                <p>
-                  => <strong> What are the school start and dismissal times?</strong> <br> Classes begin promptly at 7:30 AM and end at 2:30 PM, from Monday to Friday.
-                </p>
-                <br>
-                <p>
-                  => <strong> What should I do if my child is absent?</strong> <br> You only need to draw the attention of the school authorities via phone call or person visit to the school.
-                </p>
-                <br>
-                <p>
-                  => <strong> Are meals provided at the school?</strong> <br> No. We do not provide meals to students. However, students who bring money to school can buy food from the food venders. 
-                </p>
-            </div> ___________________________________________________________________________________
-                <br>
-             <div>
-                <h3> Health and Safety: </h3>
-                <p>
-                  => <strong> What is the policy for sick children?</strong> <br> Students with a fever or contagious illness must stay home until they are symptom-free for 24 hours without medication.
-                </p>
-                <br>
-                <p>
-                  => <strong> Can staff administer prescription medication?</strong> <br> Yes, school nurses can give medication if parents complete the official medical authorization form and provide the medicine in its original labeled container.
-                </p>
-            </div> ___________________________________________________________________________________
-                <br>   
-             <div>
-                <h3> Communication and Support: </h3>
-                <p>
-                 => <strong> How do I check my childs grades and attendance?</strong> <br> By paying a regular visit to the school and also inspecting the childs exercise books and terminal reports. 
-                </p>
-                <br>
-                <p>
-                  => <strong> Who do I contact for technical support concerning my ward?</strong> <br> You can email our IT help desk or call the headteacher during contact hours for help.
-                </p>
-            </div>
-                
-        </form>
+<body>
 
-        </section>
-    
-     <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Sunson RC Junior High School. All rights reserved.</p>
-    </footer>
-        </form>
-    </section>
+<div class="faq-container">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">Is the school a government owned school or private school?</button>
+        <div class="faq-answer">
+            <p>The school is a government school.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What are the age requirements for new students?</button>
+        <div class="faq-answer">
+            <p>There is no age limit for new students once the student completes basic 6.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How do I apply for admission?</button>
+        <div class="faq-answer">
+            <p>Pick an admission form from the school. Complete the form and submit to the headteacher together with a birth cert or date of birth.</p>
+        </div>
+    </div>
+
+<div class="faq-item">
+        <button class="faq-question">Do you charge fees for new students?</button>
+        <div class="faq-answer">
+            <p>No. We do not charge fees for admissions. The admission form is also free. </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What are the school start and dismissal times?</button>
+        <div class="faq-answer">
+            <p>Classes begin promptly at 7:30 AM and end at 2:30 PM, from Monday to Friday.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What should I do if my child is absent?</button>
+        <div class="faq-answer">
+            <p>You only need to draw the attention of the school authorities via phone call or personal visit to the school.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Are meals provided at the school?</button>
+        <div class="faq-answer">
+            <p>No. We do not provide meals to students. However, students who bring money to school can buy food from the food venders.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is the policy for sick children?</button>
+        <div class="faq-answer">
+            <p>Students with a fever or contagious illness must stay home until they are symptom-free for 24 hours without medication.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Can staff administer prescription medication?</button>
+        <div class="faq-answer">
+            <p>Yes, the school-based health corodinator can administer medication if parents complete the official medical authorization form and provide the medicine in its original labeled container.</p>
+        </div>
+    </div>
+
+     <div class="faq-item">
+        <button class="faq-question">How do I check my childs grades and attendance?</button>
+        <div class="faq-answer">
+            <p>By paying a regular visit to the school and also inspecting the childs exercise books and terminal reports.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Who do I contact for technical support concerning my ward?</button>
+        <div class="faq-answer">
+            <p>You can email our IT help desk or call the headteacher during contact hours for help.</p>
+        </div>
+    </div>
+
+
+
+</div>
+
+<script>
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+        const questionBtn = item.querySelector('.faq-question');
+        questionBtn.addEventListener('click', () => {
+            // Close other open items (optional)
+            faqItems.forEach(otherItem => {
+                if (otherItem !== item) {
+                    otherItem.classList.remove('active');
+                }
+            });
+            // Toggle active class on current item
+            item.classList.toggle('active');
+        });
+    });
+</script>
 
 </body>
 </html>

@@ -1,0 +1,145 @@
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #d487ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Slider Wrapper */
+.slider-wrapper {
+  position: relative;
+  max-width: 1200px;
+  width: 70%;
+  display: flex;
+  align-items: center;
+}
+
+/* Card Container */
+.card-container {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 40px) / 3); /* Shows 3 cards at a time */
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Hides default scrollbar for Firefox */
+  padding: 10px 5px;
+  border-radius: 20px;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.card-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual Card Styling */
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img {
+  height: 50px;
+  width: 100%;
+}
+
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.card-btn {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.card-btn:hover {
+  background-color: #555;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+#prev-btn { left: -25px; }
+#next-btn { right: -25px; }
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .card-container {
+    grid-auto-columns: calc((100% - 20px) / 2); /* Shows 2 cards */
+  }
+  #prev-btn { left: -10px; }
+  #next-btn { right: -10px; }
+}
+
+@media (max-width: 600px) {
+  .card-container {
+    grid-auto-columns: 100%; /* Shows 1 card */
+  }
+  .nav-btn { display: none; } /* Hide buttons on mobile, rely on swipe */
+}
