@@ -346,7 +346,7 @@ section h1 {
     z-index: 1;
 }
 
-.profile-box .avatar-circle {
+/* .profile-box .avatar-circle {
     position: absolute;
     right: -10px;
     width: 30px;
@@ -452,7 +452,7 @@ section h1 {
 
 .alert.error i {
     color: #f00;
-}
+} */
 
 
 
